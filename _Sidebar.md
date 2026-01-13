@@ -12,7 +12,7 @@
        <details>
           <summary>Block</summary>
           <ul>
-            <li><a href="https://github.com/midvightmirage/Payload/wiki/Creating-a-pack-Block">Creating a block</a></li>
+            <li><a href="https://github.com/midvightmirage/Payload/wiki/Creating-a-pack‐Block">Creating a block</a></li>
           </ul>
        </details>
     </li>
