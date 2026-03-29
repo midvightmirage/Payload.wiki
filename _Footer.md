@@ -1,1 +1,1 @@
-© Copyright - MidVightMirage & Maksiuhrino
+© Copyright - MidVightMirage & Max Rhino
