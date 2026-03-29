@@ -46,7 +46,6 @@ I'll go with detail, what every key does:
   - `"air"`: it makes a new air block.
   - `"amethyst"`: it makes walking on it chime.
   - `"anvil"`: it makes a new anvil type.
-- You can add your own block types with making an addon for this mod. Here's the path for the block types list:
- `midvightmirage.payload.client.handler.pack.block.BlockReader.blockTypes`
+- You can add your own block types with making an addon for this mod, by invoking `midvightmirage.payload.client.handler.pack.block.BlockReader#addBlockType`
 - `"properties"`: this tag is work in progress. For now, it only has one property:
   - `"noOcclusion"`: a boolean property, that makes, so block has no [Ambient Occlusion](https://en.wikipedia.org/wiki/Ambient_occlusion)
