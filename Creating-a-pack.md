@@ -1,4 +1,3 @@
-# Creating a pack
 To create a pack, you need to make a folder in `payload/packs` folder in your instance. You then need to create a new `JSON` file in this folder, named `pack.json`. Here's how it is supposed to look:
 ```json
 {
